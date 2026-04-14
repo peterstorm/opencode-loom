@@ -1,0 +1,23 @@
+{
+  "name": "loom-opencode",
+  "version": "1.0.0",
+  "description": "Loom orchestration for OpenCode — multi-phase feature planning and execution",
+  "type": "module",
+  "dependencies": {
+    "@opencode-ai/plugin": "latest",
+    "@opencode-ai/sdk": "latest",
+    "ts-pattern": "^5.9.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "bun-types": "^1.3.12",
+    "fast-check": "^4.5.3",
+    "typescript": "^5.0.0",
+    "vitest": "^3.0.0"
+  },
+  "scripts": {
+    "test": "bunx vitest run",
+    "test:watch": "bunx vitest --watch",
+    "typecheck": "bunx tsc --noEmit"
+  }
+}
